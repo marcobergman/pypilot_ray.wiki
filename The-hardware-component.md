@@ -14,4 +14,4 @@ The Arduino Controller is not a motor controller, but it connects to various typ
 On the pypilot.org web site and in common conversation, the Arduino controller with an H-bridge motor controller attached to it, is called the ‘Pypilot Motor Controller’, and you can purchase one in the store. This might confuse people into thinking that you can take any other common motor controller instead and hook it directly to the raspberry. You cannot, because then you miss the Arduino Controller with its specific sketch. You could say that pypilot software is not complete without the Arduino sketch.
 
 ***
-[ >>>]()
+[The User Interface component >>>](The-User-Interface-component)
