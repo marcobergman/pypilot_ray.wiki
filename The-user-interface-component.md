@@ -7,10 +7,10 @@ Now it becomes clear how a user interface could work: It shows on a display the 
 In fact, that is how the pypilot user interfaces all work. There are a couple of them. They all write and read to this same blackboard. They can even work in parallel: if you press a button in one user interface, you see the same thing happening in the other user interface. Roughly spoken, all these interfaces offer the same functionality.
 
 Now let’s go through the various interfaces that are available:
-•	Browser interface
-•	Hat Interface
-•	OpenPlotter Interface (Python)
-•	OpenCPN Plugin Interface
+* Browser interface
+* Hat Interface
+* OpenPlotter Interface (Python)
+* OpenCPN Plugin Interface
 
 First, the **Browser interface**. When you start pypilot, you can go to http://your-pypilot-server and you get a web based interface with all basic pypilot functions. What those functions are, I’ll explain later. It should always work from any laptop, tablet or smart phone. Of course, sailing a boat with a phone in your hand is not optimal, but it’s a good last resort to keep in mind.
 
