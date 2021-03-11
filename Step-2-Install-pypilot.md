@@ -14,4 +14,4 @@ When it’s done, you will see a new menu item Raspberry&#8594;Openplotter&#8594
 
 ***
 
-[Step3: The openplotter user interface >>>](xcxc)
+[Step 3: The openplotter user interface >>>](xcxc)
