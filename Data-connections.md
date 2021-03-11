@@ -11,7 +11,7 @@ For those who have used or studied pypilot before: this mechanism used to be cal
 But to conclude this part: this mechanism is only used to exchange data between pypilot software modules internally, and for User Interface operation. It’s a closed pypilot system and it is not supposed to be used for nautical data.
 
 ## External data
-External data connections are concerned with nautical data, like heading, wind angles, speed etc. To make it easy to understand, think of nmea data. Pypilot can use, or consume data, but it can also produce them.
+External data connections are concerned with nautical data, like heading, wind angles, speed etc. To make it easy to understand, think of nmea data. Pypilot can use, or **consume** data, but it can also **produce** them.
 - Nautical data produced by pypilot
   * Magnetic Heading
   * Pitch
@@ -24,9 +24,9 @@ External data connections are concerned with nautical data, like heading, wind a
   * Speed over ground
   * Apparent wind speed.
 
-At the very minimum, pypilot can do with consuming or producing no data at all. It can simply hold the boat on a certain heading using the compass heading from its own IMU. 
+At the very minimum, pypilot can do with consuming or producing **no data** at all. It can simply hold the boat on a certain heading using the compass heading from its own IMU. 
 
-The magnetic heading, pitch and heel information that the IMU produces might be useful for other consumers on the boat, so it can be made available. 
+The magnetic heading, pitch and heel information that the IMU **produces** might be useful for other consumers on the boat, so it can be made available. 
 The nautical data consumed by pypilot have already been covered in the preceding text, and it has all to do with the autopilot modes ‘GPS/Track’, ‘Wind’ and ‘True Wind’. If you provide that data to pypilot, those autopilot modes become available, and you can select them in the User Interface.
 
 ## External data connections
@@ -35,7 +35,7 @@ The external data can be transferred in 2 ways:
 * SignalK messages.
 
 ## NMEA0183 messages
-NMEA0183 messages are both provided and consumed through TCP port 20220. Just do a telnet to that port, and you will see what that means:
+NMEA0183 messages are both provided and **consumed** through TCP port 20220. Just do a telnet to that port, and you will see what that means:
 
 ```
 pi@openplotter:~ $ telnet localhost 20220
@@ -49,7 +49,8 @@ $APHDM,21.297,M*0C
 ```
 
 In the snipplet above you see pypilot providing pitch, roll and magnetic heading. 
-You can also send NMEA0183 messages to pypilot. The following messages are recognized:
+
+You can also send NMEA0183 messages to tis socket 20220. We will be doing that later. The following messages are recognized:
 * APB (bearing to waypoint and crosstrack error)
 * WMV (apparent wind angle and apparent wind speed)
 * RMC (speed over ground, lat/lon, and gps timestamp)
