@@ -1,14 +1,31 @@
-- [Pypilot Workbook](pypilot-workbook)
-- [What is pypilot?](what-is-pypilot?)
-  * [The software component](#the-software-component)
-    + [Distributions](#distributions)
-  * [The hardware component](#the-hardware-component)
-  * [The User Interface Component](#the-user-interface-component)
-- [Pypilot Workbook](#pypilot-workbook-1)
-- [What is pypilot?](#what-is-pypilot--1)
-  * [The software component](#the-software-component-1)
-    + [Distributions](#distributions-1)
-  * [The hardware component](#the-hardware-component-1)
-  * [The User Interface Component](#the-user-interface-component-1)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+Pypilot Workbook
+- [What is pypilot]
+- [The software component](The-software-component)
+  * [Distributions](The-Software-Component#Distributions)
+- [The hardware component](The-hardware-component)
+- [The User Interface component](The-User-Interface-component)
+- [Pypilot functions]
+  * [Standby mode]
+  * [Compass Mode]
+  * [GPS Mode]
+  * [Wind Mode]
+  * [True Wind mode]
+  * [IMU Sensor Calibration]
+  * [Gains]
+- [Data connections]
+  * [Internal data connections]
+  * [External data]
+  * [External data connections]
+  * [NMEA0183 messages]
+  * [SignalK messages]
+- [The steps
+  * [Step 1: Install Openplotter Headless]
+  * [Step 2: Install pypilot]
+  * [Step 3: The Openplotter pypilot user interface]
+  * [Step 5: The browser interface]
+  * [Step 6: The Arduino controller]
+  * [Step 7: OpenCPN Pypilot Plugin]
+  * [Step 8: Looking under the hood]
+  * [Step 9: Wiring up the Nano]
+  * [Step 10: Tinypilot]
+- [Todo]
