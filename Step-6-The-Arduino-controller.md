@@ -19,3 +19,5 @@ We are doing this step just to recognize what functionality starts working at wh
 * Both Tx and Rx should blink, meaning that there is two-way traffic between pypilot and the Nano. With a USB connection they both blink or they both don’t. When you connected another way it might be that Rx blinks and Tx does not.
 * If you enable the autopilot (‘AP’) you should see the word ‘Engaged’ in the autopilot control, and on the Arduino another red light should burn.
 * There will be random error messages next to the word SYNC. These error messages are called ‘flags’ in pypilot parlour, and at this point they are caused by the input pins on the Arduino being left open. Open input pins are bad practice in electronics, if they are left floating they are susceptible to electrostatic influences and worse, damage.
+***
+[Step 7: OpenCPN plugin](cvb)
