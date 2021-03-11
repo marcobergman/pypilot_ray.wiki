@@ -50,7 +50,7 @@ made imu process realtime
 ```
 If you have a problem, and no-one else can help you, run pypilot at the prompt. This output is invaluable.
 
-The quickest test of all, is to look for processes that are started by the executables. If it does not look like this, you have something to think about for yourself:
+The quickest test of all, is to look for **processes** that are started by the executables. If it does not look like this, you have something to think about for yourself:
 ```
 pi@openplotter:~ $ ps -ef | grep pypilot
 pi  4157   805  0 14:24 00:00:02 /usr/bin/python3 /usr/bin/openplotter-pypilot
@@ -66,7 +66,7 @@ pi  4672     1  0 14:34 00:00:01 /usr/bin/python /usr/local/bin/pypilot_web
 pi  4892  1555  0 14:47 00:00:00 grep --color=auto pypilot
 ```
 
-Another interesting peek is to look at the network connections that pypilot maintains:
+Another interesting peek is to look at the **network connections** that pypilot maintains:
 ```
 pi@openplotter:~ $ netstat -antlp|grep python
 tcp     0  0 0.0.0.0:23322     0.0.0.0:*           LISTEN      4548/python
