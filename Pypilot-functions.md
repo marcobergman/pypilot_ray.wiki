@@ -43,13 +43,13 @@ A disadvantage of sailing by apparent wind, is that the apparent wind angle is d
 
 ***
 
-So those are the basic functions of pypilot in nutshell. For these basic functions to work, you need to have 
+So those are the primary functions of pypilot in nutshell. For these basic functions to work, you need to have 
 
 * your IMU sensors calibrated; 
 * your gains properly set up; and 
 * you need to provide pypilot with the right nautical data. 
 
-These subjects are up next.
+These secondary functions are up next.
 
 ## IMU Sensor Calibration
 When an IMU is installed on a boat, it does not know its position. There is no set way to position it: you can put it in any way you want, as long as it is free of sources of magnetic interference. Therefore, you have to tell pypilot when the boat is level. All user interfaces have a facility for that; it is a button called ‘boat is level’. Do not forget to do this. If you don’t level it, there is no error message but the pypilot will steer like a goat.
