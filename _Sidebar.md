@@ -1,31 +1,34 @@
-- [Pypilot Workbook](Pypilot-workbook)
+https://openplotter.readthedocs.io/en/latest/getting_started/downloading.html
+https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual
+
+Pypilot Workbook
 - [What is pypilot](What-is-pypilot)
 - [The software component](The-software-component)
   * [Distributions](The-Software-Component#Distributions)
 - [The hardware component](The-hardware-component)
 - [The User Interface component](The-User-Interface-component)
-- [Pypilot functions]
-  * [Standby mode]
-  * [Compass Mode]
-  * [GPS Mode]
-  * [Wind Mode]
-  * [True Wind mode]
-  * [IMU Sensor Calibration]
-  * [Gains]
-- [Data connections]
-  * [Internal data connections]
-  * [External data]
-  * [External data connections]
-  * [NMEA0183 messages]
-  * [SignalK messages]
-- [The steps
-  * [Step 1: Install Openplotter Headless]
-  * [Step 2: Install pypilot]
-  * [Step 3: The Openplotter pypilot user interface]
-  * [Step 5: The browser interface]
-  * [Step 6: The Arduino controller]
-  * [Step 7: OpenCPN Pypilot Plugin]
-  * [Step 8: Looking under the hood]
-  * [Step 9: Wiring up the Nano]
-  * [Step 10: Tinypilot]
-- [Todo]
+- [Pypilot functions](Pypilot-functions)
+  * [Standby mode](Pypilot-functions#Standby-mode)
+  * [Compass Mode](Pypilot-functions#Compass-Mode)
+  * [GPS Mode](Pypilot-functions#GPS-Mode)
+  * [Wind Mode](Pypilot-functions#Wind-Mode)
+  * [True Wind mode](Pypilot-functions#True-Wind-mode)
+  * [IMU Sensor Calibration](Pypilot-functions#IMU-Sensor-Calibration)
+  * [Gains](Pypilot-functions#Gains)
+- [Data connections](Data-connections)
+  * [Internal data connections](Data-connections#Internal-data-connections)
+  * [External data](Data-connections#External-data)
+  * [External data connections](Data-connections#External-data-connections)
+  * [NMEA0183 messages](Data-connections#NMEA0183-messages)
+  * [SignalK messages](Data-connections#SignalK-messages)
+- [The steps](The-Steps)
+  * [Step 1: Install Openplotter Headless](Step 1:-Install-Openplotter-Headless)
+  * [Step 2: Install pypilot](Step-2:-Install-pypilot)
+  * [Step 3: The Openplotter pypilot user interface](Step-3:-The-Openplotter-pypilot-user-interface)
+  * [Step 5: The browser interface](Step-5:-The-browser-interface)
+  * [Step 6: The Arduino controller](Step-6:-The-Arduino-controller)
+  * [Step 7: OpenCPN Pypilot Plugin](Step-7:-OpenCPN-Pypilot-Plugin)
+  * [Step 8: Looking under the hood](Step-8:-Looking-under-the-hood)
+  * [Step 9: Wiring up the Nano](Step 9:-Wiring-up-the-Nano)
+  * [Step 10: Tinypilot](Step-10:-Tinypilot)
+- [Todo](Todo)
