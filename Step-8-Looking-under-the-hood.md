@@ -9,6 +9,14 @@ pypilot_web.service
 ```
 pypilot.service is the main service, it requires pypilot.boatimu, which is the compass service. The compass service can run standalone. Pypilot_web is the browser interface.
 
+To check if a service is running, use `systemctl`:
+```
+pi@openplotter:~ $ systemctl status pypilot
+pypilot.service - pypilot
+   Loaded: loaded (/etc/systemd/system/pypilot.service; disabled; vendor preset: enabled)
+   Active: active (running) since Thu 2021-03-11 16:50:17 CET; 3s ago
+```
+
 Normally services produce logging in /var/log, but on openplotter I cannot find them.
 
 Services run **scripts**. The pypilot scripts all have hooks in /usr/local/bin/:
