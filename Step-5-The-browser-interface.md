@@ -7,4 +7,4 @@ In fact, you can also open the browser interface from the machine where you are 
 Sadly, at the moment of writing, the openplotter version of the browser interface is broken, as it shows pypilot Server: Not Connected.
 
 ***
-[ >>>]()
+[Step 6: The Arduino controller >>>](Step-6-The-Arduino-controller)
