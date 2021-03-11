@@ -38,6 +38,7 @@ The external data can be transferred in 2 ways:
 NMEA0183 messages are both provided and consumed through TCP port 20220. Just do a telnet to that port, and you will see what that means:
 
 `pi@openplotter:~ $ telnet localhost 20220
+
 Trying ::1...
 Trying 127.0.0.1...
 Connected to localhost.
