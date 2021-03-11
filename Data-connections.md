@@ -3,7 +3,7 @@ There are two different types of data connections in pypilot:
 * External connections
 
 ## Internal data connections
-Before, when we talked about the four User Interfaces, we mentioned this blackboard system, which all pypilot software modules used for internal communication, and that were used by the User Interfaces to interface with the pypilot system. Let’s talk a little bit more about it, and then forget about it.
+Before, when we talked about the four User Interfaces, we mentioned this blackboard system, which all pypilot software modules used for internal communication, and that was used by the User Interfaces to interface with the pypilot system. Let’s talk a little bit more about it, and then forget about it.
 
 This blackboard system is actually called pypilotServer and pypilotClient, if you look under the hood. Between the software modules there is some interprocess communication that is used; between User Interfaces and pypilotServer it’s a JSON TCP socket connection on port 23322. The data that is stored in pypilotServer is both very volatile and very persistent: it contains pitch and heading values, that change at 10Hz, but also contains configuration items that are almost fixed. The pypilotServer stores values periodically in a file on the pypilotServer, so that’s how they survive restarts.
 
