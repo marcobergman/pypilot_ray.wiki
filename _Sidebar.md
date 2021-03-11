@@ -1,6 +1,3 @@
-https://openplotter.readthedocs.io/en/latest/getting_started/downloading.html
-https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual
-
 Pypilot Workbook
 - [What is pypilot](What-is-pypilot)
 - [The software component](The-software-component)
@@ -22,7 +19,7 @@ Pypilot Workbook
   * [NMEA0183 messages](Data-connections#NMEA0183-messages)
   * [SignalK messages](Data-connections#SignalK-messages)
 - [The steps](The-Steps)
-  * [Step 1: Install Openplotter Headless](Step 1:-Install-Openplotter-Headless)
+  * [Step 1: Install Openplotter Headless](Step-1:-Install-Openplotter-Headless)
   * [Step 2: Install pypilot](Step-2:-Install-pypilot)
   * [Step 3: The Openplotter pypilot user interface](Step-3:-The-Openplotter-pypilot-user-interface)
   * [Step 5: The browser interface](Step-5:-The-browser-interface)
