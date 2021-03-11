@@ -6,7 +6,7 @@ To install openplotter, just follow the instructions on [this link](https://open
 * After no more than 2 minutes, you will see a Wi-Fi access point appear, called ‘openplotter’. Connect your computer to it. The Wi-Fi password is 12345678.
 * Windows has a bad habit of dropping Wi-Fi connections when it cannot ping Bill Gates. So keep an eye on your connection, you might have to reconnect a few times.
 * If it sticks, you will get an IP address in the 10.10.10.0 range and you can ping 10.10.10.1. That is your openplotter raspberry.
-* Now download RealVNC VNC Viewer from here. Open it and connect to 10.10.10.1:5900. The username is pi, the password is raspberry. You will see the desktop and there will be a warning. If you are on Linux, you can use Remmina (ubuntu) or another VNC client.
+* Now download RealVNC VNC Viewer from [here](https://www.realvnc.com/en/connect/download/viewer/windows/). Open it and connect to 10.10.10.1:5900. The username is pi, the password is raspberry. You will see the desktop and there will be a warning. If you are on Linux, you can use Remmina (ubuntu) or another VNC client.
 * Ok the warning, and hit Next a few times. Along the way you need to give a new password for the user pi. At the end, this is what you see:
  
 * Don’t forget to treat yourself to something nice! You’ve achieved the first step.
