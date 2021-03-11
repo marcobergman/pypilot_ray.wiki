@@ -11,7 +11,7 @@ To make open-source software available to a wider public, ready-made distributio
 
 
 ***
-For those who don’t know what an image is: this is the contents of a complete disk. Rather than first installing an operating system like linux on a computer, and then installing all other pieces of software on it and configuring them to work together: an image is the contents of a disk that has all those components preinstalled on it. All you need to do is download the image (typically a large file) and burn it to a disk. If that sounds difficult – it isn’t: you can be up and running in half an hour.
+> For those who don’t know what an image is: this is the contents of a complete disk. Rather than first installing an operating system like linux on a computer, and then installing all other pieces of software on it and configuring them to work together: an image is the contents of a disk that has all those components preinstalled on it. All you need to do is download the image (typically a large file) and burn it to a disk. If that sounds difficult – it isn’t: you can be up and running in half an hour.
 ***
 
 
