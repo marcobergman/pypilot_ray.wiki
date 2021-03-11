@@ -9,7 +9,7 @@ To get the sketch onto the Arduino, the easiest way is to do it with a USB cable
 * The Linux way is explained in the github readme. It requires a program called avrdude that is not on the openplotter image, so you would have to install it with `sudo apt-get install avrdude`
 * The windows way requires the download and installation of the [Arduino IDE](https://www.arduino.cc/en/software/). Put the two files in a directory called ‘motor’, double-click on motor.ino, in the Arduino IDE Tools menu set Board=Arduino Nano, Processor=ATMega328P, set the com-port, and hit Upload (CTRL U). 
 
-The easiest way to hook up a Nano to your pypilot is to use the same USB cable that you programmed it with. Like this:
+When the tool says 'upload completed', the next step is to connect your arduino to the pypilot. The easiest way to hook up a Nano to your pypilot is to use the same USB cable that you programmed it with. Like this:
  
 The USB-attached Nano will enumerate as a serial device and Pypilot will probe all serial interfaces periodically, meaning it will pick up the Arduino automatically. The first thing you should notice, is that the Tx and Rx LED’s on the Nano will start blinking. This means that pypilot is talking to the Nano. In the autopilot control, you will see top-left the word Arduino appear, in the middle the word SYNC, and sometimes BADVOLTAGE_FAULT. Obviously, we’re not there yet, but if you got this far, you really deserve a proper drink.
  
