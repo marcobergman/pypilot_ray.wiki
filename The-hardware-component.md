@@ -3,7 +3,7 @@ There are two specific hardware components that are always needed for pypilot:
 * The Inertial Motion Unit (IMU); and
 * The Arduino Controller.
 
-The **IMU** measures compass heading and the motion of the boat. As we will see later, these two (heading and motion) are inextricably linked: you cannot separate them and they both are crucial to the pypilot functioning as an autopilot. The IMU is one single chip (integrated circuit) and it needs to be connected to the raspberry pi. Typically, it sits on top of the raspberry gpio header. Pypilot cannot function without this IMU – it is not possible for pypilot to steer based on an external compass, for example.
+The **IMU** measures _compass heading_ and the _motion_ of the boat. As we will see later, these two (heading and motion) are inextricably linked: you cannot separate them and they both are crucial to the pypilot functioning as an autopilot. The IMU is one single chip (integrated circuit) and it needs to be connected to the raspberry pi. Typically, it sits on top of the raspberry gpio header. Pypilot cannot function without this IMU – it is not possible for pypilot to steer based on an external compass, for example.
 
 The **Arduino Controller** is the link between the pypilot software and the actuator (motor), and any other sensors. It is always an Arduino, and typically an Arduino Nano. The software that must run on this Arduino (in Arduino-parlour: a _sketch_) is included in the pypilot software distribution, and this is a sketch called motor.ino. You must take this file from a pypilot directory and burn it onto the Arduino with Arduino programming software. 
 
