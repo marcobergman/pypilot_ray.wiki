@@ -14,16 +14,18 @@ Instead, like many IoT devices nowadays, Tinypilot manifests upon startup a wi-f
 
 * After startup, you will see a wi-fi accesspoint called pypilot; it is open and does not require a wi-fi password. Connect to it, make sure your machine uses dhcp.
 * Browse to http://192.168.14.1 and there you will see the browser interface of pypilot. 
-* Go to Configuration  Configure Wifi
+* Go to Configuration → Configure Wifi
 * Change Master(AP) to Managed(client), SSID for ‘openplotter’, and the wi-fi password of your openplotter access point, click submit.
 * Tinypilot won’t restart by itself, so you would have to unplug and replug the power. 
 * Find the IP address of your tinypilot by typing the following on your openplotter:
-
+```
 pi@openplotter:~ $ sudo grep DHCPACK /var/log/daemon.log | tail
 Mar 10 22:26:46 openplotter dnsmasq-dhcp[579]: DHCPACK(wlan9) 10.10.10.159 a4:34:d9:e4:bc:d6 marco-desktop
 Mar 10 22:46:32 openplotter dnsmasq-dhcp[579]: DHCPACK(wlan9) 10.10.10.82 b8:27:eb:16:28:c9 box
+```
+* At the time of writing, the latest tinypilot image is shipped with pypilot version v0.12, so you cannot access it with a recent OpenCPN plugin user interface. Pypilot on the tinypilot needs updating; I’ll document that later.
 
-•	At the time of writing, the latest tinypilot image is shipped with pypilot version v0.12, so you cannot access it with a recent OpenCPN plugin user interface. Pypilot on the tinypilot needs updating; I’ll document that later.
+```
 pi@openplotter:~ $ ssh tc@10.10.10.82
 tc@10.10.10.82's password: pypilot
 tinypilot is a Sailboat Autopilot Distribution for raspberry pi
@@ -39,6 +41,7 @@ tcp        0      0 0.0.0.0:2947      0.0.0.0:*     LISTEN      1707/gpsd
 tcp        0      0 0.0.0.0:80        0.0.0.0:*     LISTEN      -
 tcp        0      0 0.0.0.0:33333     0.0.0.0:*     LISTEN      -
 tcp        0      0 0.0.0.0:22        0.0.0.0:*     LISTEN      -
+```
 
 •	Note that 21311 in the output above is a sign of old age: it should be 23322.
  
