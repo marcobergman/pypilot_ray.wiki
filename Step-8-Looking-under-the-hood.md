@@ -1,6 +1,8 @@
 There is always great pleasure looking under the hood, so let’s have a good old look. I’ll show what you should see, so you can compare it with your findings if you need to diagnose a problem. 
 
+>
 > If you put some diagnostic evidence in your forum questions, you are more likely to get an answer.
+>
 
 **Services**: software that runs in the background is typically organized as ‘services’. These are the pypilot ‘systemd’ services:
 ```
