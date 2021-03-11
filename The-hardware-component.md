@@ -1,4 +1,3 @@
-## The hardware component
 So, you either install pypilot from source, or you download a distribution. What more do you need? 
 There are two specific hardware components that are always needed for pypilot:
 * The Inertial Motion Unit (IMU); and
