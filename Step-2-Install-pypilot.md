@@ -16,7 +16,7 @@ When it’s done, you will see a new menu item Raspberry&#8594;Openplotter&#8594
 <p align="center"><img src="https://user-images.githubusercontent.com/17980560/110822270-31110580-8291-11eb-8fc6-72dd6e42b019.png"/></p>
 
 * The bottom line on the screen says you need to enable i2c. Go to Raspberry&#8594;Preferences&#8594;Raspberry Pi configuration, click the Interfaces tab, and enable i2c. Go back to the pypilot user interface and click Refresh. It will now see the IMU. 
-* Finally, change Disabled to Autopilot. When the changes are applied, you have a running pypilot! Don’t let your tea grow cold.
+* Finally, change 'Disabled' to 'Autopilot'. When the changes are applied, you have a running pypilot! Don’t let your tea grow cold.
 
 ***
 
