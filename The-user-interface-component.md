@@ -1,4 +1,4 @@
-So we have software, and we have hardware. How do we interact with this system? We do that through a User Interface. Before we describe the various options, first a word about the internal workings of the pypilot software.
+So we have software, and we have hardware. How do we interact with this system? We do that through a _user interface_. Before we describe the various options, first a word about the internal workings of the pypilot software.
 
 The pypilot software consists of various modules that run at the same time in parallel. Software can do that. The modules interact with each other. How do they interact? They interact by reading and writing things on a common data storage module, like a blackboard. For instance, the compass module writes the current heading to the blackboard, the user interface module writes the intended bearing to the blackboard, and then the autopilot module reads those two values from the blackboard and steers the boat.
 
@@ -6,7 +6,7 @@ Now it becomes clear how a user interface could work: It shows on a display the 
 
 In fact, that is how the pypilot user interfaces all work. There are a couple of them. They all write and read to this same blackboard. They can even work in parallel: if you press a button in one user interface, you see the same thing happening in the other user interface. Roughly spoken, all these interfaces offer the same functionality.
 
-Now let’s go through the various interfaces that are available:
+Now let’s go through the various user interfaces that are available:
 * Browser interface
 * Hat Interface
 * OpenPlotter Interface (Python)
