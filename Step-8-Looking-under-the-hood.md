@@ -11,7 +11,7 @@ pypilot.service is the main service, it requires pypilot.boatimu, which is the c
 
 Normally services produce logging in /var/log, but on openplotter I cannot find them.
 
-Services run scripts. The pypilot scripts all have hooks in /usr/local/bin/:
+Services run **scripts**. The pypilot scripts all have hooks in /usr/local/bin/:
 ```
 pi@openplotter:/usr/local/bin $ ls -1 pypilot*
 pypilot
