@@ -1,4 +1,4 @@
-Pypilot is either ‘Standby’, or ‘On’. If it is ‘On’, there are four different autopilot modes: Compass, GPS, Wind, True Wind. Let’s put them in a bullet list:
+Pypilot is either ‘Standby’, or ‘On’. If it is ‘On’, there are four different autopilot modes: Compass, GPS, Wind, True Wind. Let’s put them in a list:
 * Standby
 * Compass
 * GPS
