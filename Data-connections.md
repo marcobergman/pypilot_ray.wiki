@@ -14,15 +14,15 @@ But to conclude this part: this mechanism is only used to exchange data between 
 External data connections are concerned with nautical data, like heading, wind angles, speed etc. To make it easy to understand, think of nmea data. Pypilot can use, or consume data, but it can also produce them.
 - Nautical data produced by pypilot
   * Magnetic Heading
-o	Pitch
-o	Heel
-o	Other
-•	Nautical data consumed by pypilot
-o	Bearing to waypoint
-o	Cross track error
-o	Apparent wind angle
-o	Speed over ground
-o	Apparent wind speed.
+  * Pitch
+  * Heel
+  * Other
+- Nautical data consumed by pypilot
+  * Bearing to waypoint
+  * Cross track error
+  * Apparent wind angle
+  * Speed over ground
+  * Apparent wind speed.
 
 At the very minimum, pypilot can do with consuming or producing no data at all. It can simply hold the boat on a certain heading using the compass heading from its own IMU. 
 
