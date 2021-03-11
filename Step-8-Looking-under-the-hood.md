@@ -7,7 +7,7 @@ pypilot_boatimu.service
 pypilot.service
 pypilot_web.service
 ```
-pypilot.service is the main service, it requires pypilot.boatimu, which is the compass service. The compass service can run standalone. Pypilot_web is the browser interface.
+pypilot.service is the main service. pypilot.boatimu is the compass service, which can run stand-alone. Pypilot_web is the browser interface; it needs the pypilot service to be running.
 
 To check if a service is running, use `systemctl`. In this example, pypilot is running:
 ```
