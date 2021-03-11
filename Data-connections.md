@@ -13,7 +13,7 @@ But to conclude this part: this mechanism is only used to exchange data between 
 ## External data
 External data connections are concerned with nautical data, like heading, wind angles, speed etc. To make it easy to understand, think of nmea data. Pypilot can use, or consume data, but it can also produce them.
 - Nautical data produced by pypilot
- * Magnetic Heading
+  * Magnetic Heading
 o	Pitch
 o	Heel
 o	Other
