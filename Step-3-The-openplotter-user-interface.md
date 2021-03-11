@@ -12,3 +12,6 @@ Let’s have a look at a few parts of the user interface that are relevant for n
   * All vertical sliders with numbers and letters are the individual gains of the chosen steering algorithm. The colorization is a feedback of the individual components of the steering algorithm doing their best to steer the boat. If you turn the IMU, you will see some activity here.
 
 We have gotten our bearings around the first pypilot User Interface. This was the openplotter one. Almost all functions that we have seen here are also available in other user interfaces.
+
+***
+[ >>>]()
