@@ -13,7 +13,7 @@ When it’s done, you will see a new menu item Raspberry&#8594;Openplotter&#8594
 </p>
 * You will see there are a few things wrong here. First, it ‘failed to detect an IMU’. I told you: pypilot needs an IMU. The IMU needs to be hooked up with 4 wires to the raspberry GPIO header. If you are smart, you ordered in advance one from the pypilot store, and you just stick it right-way-up onto the gpio header. If you think you were smart and you ordered some clone from some iffy online store, you need to solder wires to connect 3v3, SCL, SDA and GND and keep your fingers crossed.
  
-![image](https://user-images.githubusercontent.com/17980560/110822270-31110580-8291-11eb-8fc6-72dd6e42b019.png)
+<p align="center"><img src="https://user-images.githubusercontent.com/17980560/110822270-31110580-8291-11eb-8fc6-72dd6e42b019.png:/></p>
 
 * The bottom line on the screen says you need to enable i2c. Go to Raspberry&#8594;Preferences&#8594;Raspberry Pi configuration, click the Interfaces tab, and enable i2c. Go back to the pypilot user interface and click Refresh. It will now see the IMU. 
 * Finally, change Disabled to Autopilot. When the changes are applied, you have a running pypilot! Don’t let your tea grow cold.
