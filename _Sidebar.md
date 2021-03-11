@@ -26,6 +26,6 @@ Pypilot Workbook
   * [Step 6: The Arduino controller](Step-6-The-Arduino-controller)
   * [Step 7: OpenCPN Pypilot Plugin](Step-7-OpenCPN-Pypilot-Plugin)
   * [Step 8: Looking under the hood](Step-8-Looking-under-the-hood)
-  * [Step 9: Wiring up the Nano](Step 9-Wiring-up-the-Nano)
+  * [Step 9: Wiring up the Nano](Step-9-Wiring-up-the-Nano)
   * [Step 10: Tinypilot](Step-10-Tinypilot)
 - [Todo](Todo)
