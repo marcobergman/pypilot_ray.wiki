@@ -61,9 +61,8 @@ It has already been mentioned a few times: for the autopilot mode GPS/Track pypi
 To interface these nmea messages to and from pypilot, you can configure your multiplexer to do so. There are various options: you can use a hardware multiplexer, OpenCPN Data Connections, kplex, signalk.
 
 One very special option is the **Forward NMEA** checkbox in the OpenCPN pypilot plugin. If you check that box in the plugin, all these NMEA sentences are automatically synchronized between OpenCPN and pypilot. No questions asked. Quite neat, now you know the background, right?
-
-***
-[ >>>]()
-
 ## SignalK messages
 Until recently, making these external data connections with NMEA messages over TCP port 20220 was the only option. Recently, a more modern option has become available, and this is signalk. I’ll explain more about signalk later, but if you have it set up properly, all communication of nautical data is automatically taken care of. From the pypilot perspective, this is zero configuration. From the signalk’s perspective, you must make sure mdns is switched on in the Server settings, and you must approve the Access Request in the signalk Security menu.
+
+***
+[The Steps >>>](The-Steps)
