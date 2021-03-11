@@ -2,6 +2,7 @@ In this step, you will install pypilot. In Openplotter, this is dead easy. Refer
 
 * The top left corner shows a raspberry icon. This is your start menu. When I say Raspberry, I mean this icon.
 * Click Raspberry&#8594;Openplotter&#8594;Settings. In the first tab, you will see a list of Openplotter apps. You will see ‘Press refresh’ at least 7 times in your screen, so don’t ignore it. It is this button:
+
 ![image](https://user-images.githubusercontent.com/17980560/110821208-25710f00-8290-11eb-80f0-70bf8b9ef610.png)
 * At this point, the Settings panel will hang. It hangs because it is trying to access the internet. You can now try to act like a smart IT professional, trying something for which you don’t have to get off your chair, or you can get yourself a good old ethernet cable and stick it in the raspberry. For the sake of getting on with it, I suggest the latter. The screen will refresh with version numbers.
 * Scroll down to Pypilot, click it, install it, say yes. It will take a few minutes. Go get yourself a cup of tea in the meantime.
