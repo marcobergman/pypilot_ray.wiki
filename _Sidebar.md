@@ -1,5 +1,5 @@
 - [Pypilot Workbook](pypilot-workbook)
-- [What is pypilot?](What is pypilot?#what-is-pypilot-)
+- [What is pypilot?](What is pypilot#what-is-pypilot-)
   * [The software component](#the-software-component)
     + [Distributions](#distributions)
   * [The hardware component](#the-hardware-component)
