@@ -23,7 +23,7 @@ First, the pypilot **compass heading**. As said, this is the compass heading tha
 
 Second thing to mention is the **gains** of the steering mechanism. They determine reactiveness of the steering, and suppression of overshoot. There are quite a few gains available. The values of these gains are different for each boat, so they need to be set properly. 
 
-So to use compass mode, you need to make sure your compass has been calibrated and your gains are set properly. More about both of them later.
+So to use compass mode, you need to make sure your compass has been calibrated, and your gains are set properly. More about both of them later.
 
 ## GPS Mode
 Another autopilot mode is the GPS mode. In fact, this is a bad name. It should have been called Track mode. Because that is what it does. In this mode, pypilot follows a track.
