@@ -1,3 +1,5 @@
+First thing we do is to install openplotter, because it is by far the easiest and quickest way to get pypilot up and running. 
+
 To install openplotter, just follow the instructions on [this link](https://openplotter.readthedocs.io/en/latest/getting_started/installing.html): Installing / Basic. You only need an SD card, a Raspberry Pi, and an SD card reader. ‘Headless’ means that you don’t need to hook up any screen, mouse or keyboard to your raspberry: you access the raspberry through VNC, a remote desktop type of thing.
 * **Download** ‘Openplotter Headless’ from [this link](https://openplotter.readthedocs.io/en/latest/getting_started/downloading.html), and unzip it. I got an image file called 2020-12-16-OpenPlotter-v2-Headless.img after unzipping.
 * **Burn** that file onto the SD card with the [Raspberry Pi Imager](https://www.raspberrypi.org/software/). In the Operating System dropdown box, scroll all the way down, 'Use Custom', then select the .img file.
