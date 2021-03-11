@@ -8,7 +8,7 @@ Pypilot is either ‘Standby’, or ‘On’. If it is ‘On’, there are four 
 We'll go through each of these basic functions.
 
 ## Standby mode
-In this mode, any user interface will show the **current compass heading**. Mind you, this is the compass heading that comes from the pypilot IMU. If you have another electronic compass on your boat, pypilot will totally ignore it. 
+In this mode, each user interface will show the **current compass heading**. Mind you, this is the compass heading that comes from the pypilot IMU. If you have another electronic compass on your boat, pypilot will totally ignore it. 
 
 Next to showing the compass heading, there are some buttons to **move the rudder** left or right or possibly center it. This is intended to align your actuator with your tiller so you can hook it on. And, if you are lazy you could steer the boat with your buttons. 
 
