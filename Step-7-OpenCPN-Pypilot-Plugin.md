@@ -1,6 +1,6 @@
 This is my favourite interface. It is slick and snappy. I am a keen OpenCPN user and use quite a few of the plugins. To install the pypilot plugin:
 
-* Start Raspberry OpenplotterOpenCPN
+* Start Raspberry→Openplotter→OpenCPN
 * In the toolbar, click the first icon that looks like a gear wheel. For future reference, this is the ‘Options’ menu.
 * Click the ‘Plugins’ tab
 * In the lower left hit ‘Update Plugin Catalog: Master’. This takes a few seconds; make sure your ethernet cable is in.
