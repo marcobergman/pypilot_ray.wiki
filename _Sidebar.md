@@ -1,4 +1,4 @@
-- [Pypilot Workbook](#pypilot-workbook)
+- [Pypilot Workbook](pypilot_ray#pypilot-workbook)
 - [What is pypilot?](#what-is-pypilot-)
   * [The software component](#the-software-component)
     + [Distributions](#distributions)
