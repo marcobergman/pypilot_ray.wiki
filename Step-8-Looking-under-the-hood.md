@@ -85,4 +85,4 @@ You can also see that pypilot reaches out to 2947, which is the gps daemon. You 
 
 ***
 
-[Step 9: Wiring up the Nano >>>](asfa)
+[Step 9: Wiring up the Nano >>>](Step-9-Wiring-up-the-Nano)
