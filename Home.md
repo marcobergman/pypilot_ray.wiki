@@ -16,8 +16,8 @@ The core component of pypilot is the pypilot software. The pypilot software is o
 
 ### Distributions
 To make open-source software available to a wider public, ready-made distributions are made out of it. Pypilot is distributed in two distributions:
-•	OpenPlotter image, and
-•	TinyPilot image.
+* OpenPlotter image, and
+* TinyPilot image.
 OpenPlotter is an elaborate marine navigation system, based on raspberry pi hardware and various open-source, free software components. Pypilot is one of them. You can download the system from the  openplotter download site as an image, put it on an SD card, stick it in a raspberry pi and you have all the software components at your fingertips. 
 
 Tinypilot is also an image-based pypilot distribution, that sits well on a small, dedicated raspberry pi; dedicated to and highly optimized for just pypilot. It can be downloaded from the pypilot.org site. It is slightly more technical to roll out, as it is intended to run with a specially made keyboard and display unit, although you could do without. The good news is, that you can buy a ready-made tinypilot at the pypilot store, including hardware and software.
