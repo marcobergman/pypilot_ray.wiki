@@ -35,22 +35,19 @@ The external data can be transferred in 2 ways:
 * SignalK messages.
 
 ## NMEA0183 messages
-NMEA0183 messages are both provided and **consumed** through TCP port 20220. Just do a telnet to that port, and you will see what that means:
+NMEA0183 messages are both **provided** and **consumed** through TCP port 20220. Just do a telnet to that port, and you will see what that means:
 
 ```
 pi@openplotter:~ $ telnet localhost 20220
-Trying ::1...
-Trying 127.0.0.1...
 Connected to localhost.
-Escape character is '^]'.
 $APXDR,A,1.743,D,PTCH*7A
 $APXDR,A,0.277,D,ROLL*6B
 $APHDM,21.297,M*0C
 ```
 
-In the snipplet above you see pypilot providing pitch, roll and magnetic heading. 
+In the snipplet above you see how you **receive **from pypilot the pitch, roll and magnetic heading. 
 
-You can also send NMEA0183 messages to tis socket 20220. We will be doing that later. The following messages are recognized:
+You can also **send** NMEA0183 messages to this socket 20220. The following messages are recognized:
 * APB (bearing to waypoint and crosstrack error)
 * WMV (apparent wind angle and apparent wind speed)
 * RMC (speed over ground, lat/lon, and gps timestamp)
