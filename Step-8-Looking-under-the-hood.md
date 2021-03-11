@@ -25,7 +25,7 @@ pypilot_scope
 pypilot_servo
 pypilot_web
 ```
-Some of these scripts require the main pypilot service to be running, some are the main service. Some of them have a GUI, some of them have a CLI. I’m not explaining them all, there is some documentation in the github readme. What is interesting, is to disable pypilot in the openplotter user interface and then run it at the prompt for user pi:
+Some of these scripts require the main pypilot service to be running, some are the main service. Some of them have a GUI, some of them have a CLI. I’m not explaining them all, there is some documentation in the github readme. What is interesting, is to disable pypilot in the openplotter user interface, and then run it at the prompt for user pi:
 ```
 pi@openplotter:~ $ pypilot
 imu process 4260
