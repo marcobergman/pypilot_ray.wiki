@@ -14,4 +14,4 @@ To make open-source software available to a wider public, ready-made distributio
 Pypilot runs on linux, but it was developed on Raspbian, and most implementations run on raspberries pi3 or pi4. Tinypilot is intended to run on a pizero-w; the image has a special lightweight linux on it called tinycore.
 
 ***
-[ >>>]()
+[The hardware component >>>](The-hardware-component)
