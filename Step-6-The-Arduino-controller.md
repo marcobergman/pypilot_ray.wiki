@@ -7,7 +7,7 @@ Next is to get the sketch. You need two files and you best get them from github:
 To get the sketch onto the Arduino, the easiest way is to do it with a USB cable. There are two options: you program the Arduino the Linux way, or the Windows way.
 
 * The Linux way is explained in the github readme. It requires a program called avrdude that is not on the openplotter image, so you would have to install it with `sudo apt-get install avrdude`
-* The windows way requires the download and installation of the Arduino IDE. Put the two files in a directory called ‘motor’, double-click on motor.ino, in the Arduino IDE Tools menu set Board=Arduino Nano, Processor=ATMega328P, set the com-port, and hit Upload (CTRL U). 
+* The windows way requires the download and installation of the [Arduino IDE](https://www.arduino.cc/en/software/). Put the two files in a directory called ‘motor’, double-click on motor.ino, in the Arduino IDE Tools menu set Board=Arduino Nano, Processor=ATMega328P, set the com-port, and hit Upload (CTRL U). 
 
 The easiest way to hook up a Nano to your pypilot is to use the same USB cable that you programmed it with. Like this:
  
