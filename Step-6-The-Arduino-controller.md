@@ -11,13 +11,13 @@ To get the sketch onto the Arduino, the easiest way is to do it with a USB cable
 
 When the tool says 'upload completed', the next step is to connect your arduino to the pypilot. The easiest way to hook up a Nano to your pypilot is to use the same USB cable that you programmed it with. Like this:
  
-The USB-attached Nano will enumerate as a serial device and Pypilot will probe all serial interfaces periodically, meaning it will pick up the Arduino automatically. The first thing you should notice, is that the Tx and Rx LED’s on the Nano will start blinking. This means that pypilot is talking to the Nano. In the autopilot control, you will see top-left the word Arduino appear, in the middle the word SYNC, and sometimes BADVOLTAGE_FAULT. These are the tell-tale signs that a brilliant system is starting to become alive. Judging by the word FAULT, we’re not there yet, but if you got this far, you really deserve a proper drink.
+The USB-attached Nano will enumerate as a serial device and Pypilot will probe all serial interfaces periodically, meaning that after a while, the pypilot will automatically recognize the presence of the Arduino. When this happens, the first thing you should notice, is that the Tx and Rx LED’s on the Nano will start blinking. This means that pypilot is talking to the Nano. In the autopilot control, you will see top-left the word Arduino appear, in the middle the word SYNC, and sometimes BADVOLTAGE_FAULT. These are the tell-tale signs that a brilliant system is starting to become alive. Judging by the word FAULT, we’re not there yet, but if you got this far, you really deserve a proper drink.
  
 
 We are doing this step just to recognize what functionality starts working at what stage. At this stage you should see the following:
 
 * Both Tx and Rx should blink, meaning that there is two-way traffic between pypilot and the Nano. With a USB connection they both blink or they both don’t. When you connected another way it might be that Rx blinks and Tx does not. If that is the case, give a shout.
-* If you enable the autopilot (‘AP’) you should see the word ‘Engaged’ in the autopilot control, and on the Arduino another red light should burn.
-* There will be random error messages next to the word SYNC. These error messages are called ‘flags’ in pypilot parlour, and at this point they are caused by the input pins on the Arduino being left open. Open input pins are bad practice in electronics; if they are left 'floating' they are susceptible to electrostatic influences and worse, damage.
+* If you enable the autopilot (‘AP’) you should see the word ‘Engaged’ in the autopilot control, and on the Arduino another red LED should burn.
+* There will be random error messages next to the word SYNC, and this can be expected. These error messages are called ‘flags’ in pypilot parlour, and at this point they are caused by the input pins on the Arduino being left open. Open input pins are bad practice in electronics; if they are left 'floating' they are susceptible to electrostatic influences and worse, damage.
 ***
 [Step 7: OpenCPN plugin >>>](Step-7-OpenCPN-Pypilot-Plugin)
