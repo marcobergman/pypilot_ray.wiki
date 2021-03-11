@@ -1,4 +1,5 @@
 Pypilot Workbook
+- [Introduction](Home)
 - [What is pypilot](What-is-pypilot)
 - [The software component](The-software-component)
   * [Distributions](The-Software-Component#Distributions)
