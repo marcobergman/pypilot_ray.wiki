@@ -29,3 +29,6 @@ Sensors related to Arduino pins include controller temperature, motor temperatur
 In the ‘basic’ and ‘simple’ pilot steering algorithms, the rudder feedback is not used for positioning the servo, only for soft end of travel stops. In the recently released pilot steering algorithm ‘absolute’ the rudder feedback is used for positioning.
 
 For now this ends this little braindump on the electronics. If you are not into electronics, you’d better buy a ready-made Pypilot Motor Controller. 
+
+***
+[ >>>]()
