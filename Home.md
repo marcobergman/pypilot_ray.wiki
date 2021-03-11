@@ -18,9 +18,10 @@ The core component of pypilot is the pypilot software. The pypilot software is o
 To make open-source software available to a wider public, ready-made distributions are made out of it. Pypilot is distributed in two distributions:
 * OpenPlotter image, and
 * TinyPilot image.
-OpenPlotter is an elaborate marine navigation system, based on raspberry pi hardware and various open-source, free software components. Pypilot is one of them. You can download the system from the  openplotter download site as an image, put it on an SD card, stick it in a raspberry pi and you have all the software components at your fingertips. 
 
-Tinypilot is also an image-based pypilot distribution, that sits well on a small, dedicated raspberry pi; dedicated to and highly optimized for just pypilot. It can be downloaded from the pypilot.org site. It is slightly more technical to roll out, as it is intended to run with a specially made keyboard and display unit, although you could do without. The good news is, that you can buy a ready-made tinypilot at the pypilot store, including hardware and software.
+**OpenPlotter **is an elaborate marine navigation system, based on raspberry pi hardware and various open-source, free software components. Pypilot is one of them. You can download the system from the  openplotter download site as an image, put it on an SD card, stick it in a raspberry pi and you have all the software components at your fingertips. 
+
+**Tinypilot **is also an image-based pypilot distribution, that sits well on a small, dedicated raspberry pi; dedicated to and highly optimized for just pypilot. It can be downloaded from the pypilot.org site. It is slightly more technical to roll out, as it is intended to run with a specially made keyboard and display unit, although you could do without. The good news is, that you can buy a ready-made tinypilot at the pypilot store, including hardware and software.
 
 
 ***
@@ -69,6 +70,8 @@ Second, the **Hat Interface**. This is the one that works with the small LCD scr
 Third, the **Openplotter Interface**. As said, you can download the OpenPlotter marine navigation system and it has pypilot included. Specially for OpenPlotter, a python-based interface was added, with popup windows etc. This Openplotter interface is typically connected to the same pypilot that runs on the openplotter raspberry. Again, it has all the standard functionality that pypilot offers. 
 
 Last, but not least, there is a very special pypilot interface, that takes the shape of a **plugin to OpenCPN**. OpenCPN is nautical chart plotter software, it has a moving map etc. If you install the pypilot plugin in opencpn, you get an extra button, and when you click it, yet another pypilot user interface pops up. In theory, this plugin has nothing to do with opencpn, in the sense that it is yet another pypilot user interface. It is relatively slick and snappy because it has been programmed in C++, like OpenCPN, and it’s conveniently located under a button, so it does not take long to start up. What makes it special is that is has some specific integration features with OpenCPN. For instance, it shows on the map where pypilot is steering towards. More on this later.
+
+***
 
 So these four user interfaces all have in common that they interface to the pypilot system through this blackboard module, that is part of the pypilot software. The real pypilot functions are defined by the pypilot software; the user interfaces only make them accessible. So now it is time to describe what those pypilot functions really are.
 
