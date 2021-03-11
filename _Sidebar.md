@@ -1,4 +1,4 @@
-- [Pypilot Workbook](Pypilot workbook)
+- [Pypilot Workbook](Pypilot-workbook)
 - [What is pypilot](What-is-pypilot)
 - [The software component](The-software-component)
   * [Distributions](The-Software-Component#Distributions)
