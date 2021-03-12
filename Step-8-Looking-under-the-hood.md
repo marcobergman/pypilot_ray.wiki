@@ -1,4 +1,4 @@
-There is always great pleasure looking under the hood, so let’s have a good old look. It'll show what you should see, so you can compare it with your own findings if you need to diagnose a problem. 
+There is always great pleasure looking under the hood, so let’s have a good old look. It'll show what you should see, so you can compare it with your own findings if you need to diagnose a problem. This page assumes some linux background knowledge, but if you lack that, try to follow the examples and you will be into it before you know it.
 
 > If you put some diagnostic evidence in your forum questions, you are more likely to get a quick answer. Even better: when you go under the hood first, you might be able to answer your own question even before asking it! 
 
@@ -19,8 +19,6 @@ pypilot.service - pypilot
    Active: active (running) since Thu 2021-03-11 16:50:17 CET; 3s ago
 ```
 
-Normally services produce logging in /var/log, but on openplotter I cannot find them.
-
 Services run **scripts**. The pypilot scripts all have hooks in /usr/local/bin/:
 ```
 pi@openplotter:/usr/local/bin $ ls -1 pypilot*
@@ -39,7 +37,7 @@ Some of these scripts require the main pypilot service to be running, some are t
 
 > What is interesting, is that these pypilot hooks default to the pypilot that is running on the 'localhost'. Localhost is IT-speak for 'this computer'. Many of the pypilot hooks can be invoked with the IP-address of another pypilot that runs remotely, for example, a tinypilot. So if you have a tinypilot running, you can run an openplotter scope remotely on the tinypilot's data. I might come back later to this, but for now, remember this well: the openplotter user interface components are not limited to a pypilot that runs on openplotter.
 
-Another interesting option is to disable pypilot in the openplotter user interface, and then run it at the prompt for user pi:
+Normally services produce logging in /var/log, but on openplotter I cannot find them. If something is wrong, you might want to to disable pypilot in the openplotter user interface (or stop the service), and then run it at the prompt for user pi:
 ```
 pi@openplotter:~ $ pypilot
 imu process 4260
@@ -54,7 +52,7 @@ gps process 4267
 made imu process realtime
 […] etc.
 ```
-If you have a problem, and no-one else can help you, run pypilot at the prompt. This output is invaluable.
+Remember: if you have a problem, and no-one else can help you, run pypilot at the prompt. Carefully read the output: it is invaluable.
 
 The quickest test of all, is to look for **processes** that are started by the executables. If it does not look like this, you have something to think about for yourself:
 ```
