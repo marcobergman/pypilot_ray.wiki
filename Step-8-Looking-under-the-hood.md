@@ -11,7 +11,7 @@ pypilot_web.service
 ```
 pypilot.service is the main service. pypilot.boatimu is the compass service, which can run stand-alone. Pypilot_web is the browser interface; it needs the pypilot service to be running.
 
-To check if a service is running, use `systemctl`. In this example, the pypilot service is running. Don't ask questions unless you know for sure that your pypilot is running:
+To check if a service is running, use `systemctl`. In this example, the pypilot service is running. Don't ask questions unless you know for sure that your pypilot service is running:
 ```
 pi@openplotter:~ $ systemctl status pypilot
 pypilot.service - pypilot
