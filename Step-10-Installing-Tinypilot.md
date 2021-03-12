@@ -17,6 +17,9 @@ Instead, like many IoT devices nowadays, Tinypilot manifests upon startup a wi-f
 * Browse to http://192.168.14.1 and there you will see the browser interface of pypilot. 
 * Go to Configuration → Configure Wifi
 * Change Master(AP) to Managed(client), SSID for ‘openplotter’, and the wi-fi password of your openplotter access point, click submit.
+
+![image](https://user-images.githubusercontent.com/17980560/110995268-588fcd00-837a-11eb-9055-121afd291bae.png)
+
 * Tinypilot won’t restart by itself, so you would have to unplug and replug the power. 
 * Find the IP address of your tinypilot by typing the following on your openplotter:
 ```
