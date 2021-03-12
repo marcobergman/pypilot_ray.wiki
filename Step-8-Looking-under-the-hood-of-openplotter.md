@@ -2,7 +2,7 @@ There is always great pleasure looking under the hood, so let’s have a good ol
 
 > If you put some diagnostic evidence in your forum questions, you are more likely to get a quick answer. Even better: when you go under the hood first, you might be able to answer your own question even before asking it! 
 
-**Services**: software that runs in the background is typically organized as ‘services’. These are the pypilot ‘systemd’ services:
+**Services**: software that runs in the background is typically organized as ‘services’. The pypilot ‘systemd’ service definitions are in /etc/systemd/system/:
 ```
 pi@openplotter:/etc/systemd/system $ ls -1 pypilot*
 pypilot_boatimu.service
