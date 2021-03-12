@@ -24,7 +24,9 @@ pi@openplotter:~ $ sudo grep DHCPACK /var/log/daemon.log | tail
 Mar 10 22:26:46 openplotter dnsmasq-dhcp[579]: DHCPACK(wlan9) 10.10.10.159 a4:34:d9:e4:bc:d6 marco-desktop
 Mar 10 22:46:32 openplotter dnsmasq-dhcp[579]: DHCPACK(wlan9) 10.10.10.82 b8:27:eb:16:28:c9 box
 ```
-In the example above, you see that the last IP-address that was handed out, was 10.10.10.82, so you should be able to type http://10.10.10.82 in your browser to get the browser interface of tinypilot. If you also add an IMU, you will have an autopilot system in the palm of your hand.
+In the example above, you see that the last IP-address that was handed out, was 10.10.10.82, so you should be able to type http://10.10.10.82 in your browser to get back to the browser interface of tinypilot. If you also add an IMU, you will have an autopilot system in the palm of your hand.
+
+
 
 * At the time of writing, the latest tinypilot image is shipped with pypilot version v0.12, so you cannot access it with a recent OpenCPN plugin user interface. Pypilot on the tinypilot needs updating; I’ll document that later.
 
