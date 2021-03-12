@@ -34,4 +34,4 @@ pi@openplotter:~ $ cat /usr/local/bin/pypilot
 ```
 
 ***
-[Step 8: Looking under the hood >>>](Step-8-Looking-under-the-hood)
+[Step 8: Looking under the hood >>>](Step-8-Looking-under-the-hood-of-openplotter)
