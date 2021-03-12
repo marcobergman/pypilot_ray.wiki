@@ -1,6 +1,6 @@
 There is always great pleasure looking under the hood, so let’s have a good old look. I’ll show what you should see, so you can compare it with your findings if you need to diagnose a problem. 
 
-> If you put some diagnostic evidence in your forum questions, you are more likely to get a quick answer. Even better: when you go under the hood first, you might be able to anser your own question even before asking it! 
+> If you put some diagnostic evidence in your forum questions, you are more likely to get a quick answer. Even better: when you go under the hood first, you might be able to answer your own question even before asking it! 
 
 **Services**: software that runs in the background is typically organized as ‘services’. These are the pypilot ‘systemd’ services:
 ```
