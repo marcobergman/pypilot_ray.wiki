@@ -10,7 +10,9 @@ This is my favourite interface. It is slick and snappy. I am a keen OpenCPN user
 * At this point, the plugin should connect and become alive. The pypilot button will turn from grey to red, and to green if you engage it. There are a few small differences with the openplotter user interface:
   * If the Arduino is not present, it says ‘no motor controller’, instead of ‘None’. If it is present, it says ‘idle’ or ‘OK’ instead of ‘Arduino’.
   * The gains are now under a button, there is no scope, but there is a statistics screen.
-  * Instead of a rudder slider, you now have the familiar left and right buttons.
+  * Instead of a rudder slider, you now have the familiar left and right buttons:
+
+![image](https://user-images.githubusercontent.com/17980560/110982344-b5828780-8368-11eb-9178-347daf87390f.png)
  
 * At the time of writing, it does not work immediately. A quick check reveals the cause: the pypilot software version that is installed by openplotter is old (v0.16), and still listens on the old internal port signalk/21311, instead of the new one pypilotServer/23322; to which port the spanking new OpenCPN plugin is trying to connect to.
 * If you cannot wait, the following commands will get you the latest version of pypilot (v0.24), from source, from github. 
