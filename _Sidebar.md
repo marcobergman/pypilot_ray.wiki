@@ -26,7 +26,7 @@ Pypilot Workbook
   * [Step 5: The browser interface](Step-5-The-browser-interface)
   * [Step 6: The Arduino controller](Step-6-The-Arduino-controller)
   * [Step 7: OpenCPN Pypilot Plugin](Step-7-OpenCPN-Pypilot-Plugin)
-  * [Step 8: Looking under the hood](Step-8-Looking-under-the-hood-openplotter)
+  * [Step 8: Looking under the hood](Step-8-Looking-under-the-hood-of-openplotter)
   * [Step 9: Wiring up the Nano](Step-9-Wiring-up-the-Nano)
   * [Step 10: Installing Tinypilot](Step-10-Installing-Tinypilot)
 - [Todo](Todo)
