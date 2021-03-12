@@ -1,0 +1,1 @@
+http://www.tinycorelinux.net/corebook.pdf
