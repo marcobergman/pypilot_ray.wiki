@@ -2,7 +2,7 @@ On the openplotter pypilot User Interface screen, there are two more buttons ‘
 
 ![image](https://user-images.githubusercontent.com/17980560/110981380-5a9c6080-8367-11eb-8cf5-785f5263cb42.png)
 
-When you click 'Open', it starts a browser on localhost:8080, which is where the browser interface sits.
+When you click 'Open', it starts a browser on http://localhost:8080, which is where the browser interface sits.
 
 > Note: on Tinypilot, the interface sits at port :80
 
