@@ -54,7 +54,7 @@ made imu process realtime
 ```
 Remember: if you have a problem, and no-one else can help you, run pypilot at the prompt. Carefully read the output: it is invaluable.
 
-The quickest test of all, is to look for **processes** that are started by the executables. If it does not look like this, you have something to think about for yourself:
+The quickest test of all, is to look for **processes** that are started by the pypilot scripts. If it does not look like this, you have something to think about for yourself:
 ```
 pi@openplotter:~ $ ps -ef | grep pypilot
 pi  4157   805  0 14:24 00:00:02 /usr/bin/python3 /usr/bin/openplotter-pypilot
