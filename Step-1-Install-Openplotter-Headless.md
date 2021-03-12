@@ -13,7 +13,7 @@ To install openplotter, just follow the instructions on [this link](https://open
 * Now download RealVNC VNC Viewer from [here](https://www.realvnc.com/en/connect/download/viewer/windows/). Open it and connect to 10.10.10.1:5900. The username is pi, the password is raspberry. You will see the desktop and there will be a warning. If you are on Linux, you can use Remmina (ubuntu) or another VNC client.
 * Ok the warning, and hit Next a few times. Along the way you need to give a new password for the user pi. At the end, this is what you see:
 
-![image](https://user-images.githubusercontent.com/17980560/110821795-b516bd80-8290-11eb-9b91-c281b9c4ad36.png)
+<p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110821795-b516bd80-8290-11eb-9b91-c281b9c4ad36.png"/></p>
 
 * Don’t forget to treat yourself to something nice! You’ve achieved the first step.
 
