@@ -1,10 +1,11 @@
 http://www.tinycorelinux.net/corebook.pdf
 
-username tc password pypilot
+- username tc password pypilot
 
-In debian, packages are .deb files and they are once installed from the .deb file onto the file system. 
-In tinycore linux, packages are .tcz files, and they are loaded at boot-time onto a read-only filesystem, and a symbolic link is created to the executables.
+- In debian, packages are .deb files and they are once installed from the .deb file onto the file system. 
+- In tinycore linux, packages are .tcz files, and they are loaded at boot-time onto a read-only filesystem, and a symbolic link is created to the executables.
 
+```
 # This is the pypilot package:
 tc@box:~$ find / -name pypilot.tcz 2>/dev/null
 /mnt/mmcblk0p2/tce/optional/pypilot.tcz
@@ -54,3 +55,4 @@ servo is running too _slowly_ 0.0678148269653
 value 65535
 arduino servo found on [u'/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0', 38400]
 serialprobe success: /home/tc/.pypilot/servodevice [u'/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0', 38400]
+```
