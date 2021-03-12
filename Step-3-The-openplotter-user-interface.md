@@ -1,6 +1,6 @@
 Let’s have a look at a few parts of the user interface that are relevant for now. Click the ‘Control’ button. The **Autopilot Control screen** comes up. You will have this:
 
- ![image](https://user-images.githubusercontent.com/17980560/110976103-c7f8c300-8360-11eb-9905-306d79e21ec2.png)
+<p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110976103-c7f8c300-8360-11eb-9905-306d79e21ec2.png"/></p>
 
 * The **Autopilot Control screen** is the equivalent of the physical button panel known from boat autopilots. You will see a compass heading. Turn your raspberry and you will see it moving. The big red AP is the button that turns the autopilot on. For now, only Compass mode is enabled. We are not feeding it track or wind data yet, so that makes sense. 
 * Both Autopilot Control and the pypilot User Interface app have a button **Calibration**, which points to the same facility. The Calibration facility has 5 tabs, of which the first is Alignment. Here you will see that very important button ‘Boat is level’. Click it and the boat representation will righten. The rest of the calibration I never got to work at home. It only seems to work on the boat. Don’t ask me why.
