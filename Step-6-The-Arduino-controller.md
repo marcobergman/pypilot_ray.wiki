@@ -11,11 +11,11 @@ To get the sketch onto the Arduino, the easiest way is to do it with a USB cable
 
 When the tool says 'upload completed', the next step is to connect your arduino to the pypilot. The easiest way to hook up a Nano to your pypilot is to use the same USB cable that you programmed it with. Like this:
  
-![image](https://user-images.githubusercontent.com/17980560/110981993-44db6b00-8368-11eb-8876-92fadeb8c170.png)
+<p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110981993-44db6b00-8368-11eb-8876-92fadeb8c170.png"/></p>
 
 The USB-attached Nano will enumerate as a serial device and Pypilot will probe all serial interfaces periodically, meaning that after a while, the pypilot will automatically recognize the presence of the Arduino. When this happens, the first thing you should notice, is that the Tx and Rx LED’s on the Nano will start blinking. This means that pypilot is talking to the Nano. In the autopilot control, you will see top-left the word Arduino appear, in the middle the word SYNC, and sometimes BADVOLTAGE_FAULT. These are the tell-tale signs that a brilliant system is starting to become alive. Judging by the word FAULT, we’re not there yet, but if you got this far, you really deserve a proper drink.
  
-![image](https://user-images.githubusercontent.com/17980560/110982106-66d4ed80-8368-11eb-999b-38d11beb0e5f.png)
+<p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110982106-66d4ed80-8368-11eb-999b-38d11beb0e5f.png"/></p>
 
 We are doing this step just to recognize what functionality starts working at what stage. At this stage you should see the following:
 
