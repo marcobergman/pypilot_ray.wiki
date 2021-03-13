@@ -16,8 +16,14 @@ Example:
 ```
 # In this example, 10.10.10.2 is the address on the tinypilot
 pi@openplotter:~ $ pypilot_client -s 10.10.10.2
+[whole database dumped]
 pi@openplotter:~ $ pypilot_client -s 10.10.10.2 -c ap.heading_error
+ap.heading_error = -2.122
+ap.heading_error = -2.154
+ap.heading_error = -2.158
+^C
 pi@openplotter:~ $ pypilot_calibration
+[...]
 ```
 
 ***
