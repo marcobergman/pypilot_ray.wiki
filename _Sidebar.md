@@ -23,7 +23,7 @@ Pypilot Workbook
   * [Step 1: Install Openplotter Headless](Step-1-Install-Openplotter-Headless)
   * [Step 2: Install pypilot](Step-2-Install-pypilot)
   * [Step 3: The openplotter user interface](Step-3-The-openplotter-user-interface)
-  * [Step 5: The browser interface](Step-5-The-browser-interface)
+  * [Step 4: The browser interface](Step-4-The-browser-interface)
   * [Step 6: The Arduino controller](Step-6-The-Arduino-controller)
   * [Step 7: OpenCPN Pypilot Plugin](Step-7-OpenCPN-Pypilot-Plugin)
   * [Step 8: Looking under the hood](Step-8-Looking-under-the-hood-of-openplotter)
