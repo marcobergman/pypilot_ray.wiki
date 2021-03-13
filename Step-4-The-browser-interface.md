@@ -10,7 +10,7 @@ In fact, you can also open the browser interface from the machine where you are 
  
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110981510-8881a500-8367-11eb-8679-792757488941.png"/></p>
  
-Sadly, at the moment of writing, the openplotter version of the browser interface is broken, as it shows pypilot Server: Not Connected. This seems to be related to a library incompatibity that can be solved with the following workaround:
+At the moment of writing, it shows pypilot Server: Not Connected. This seems to be related to a library incompatibity that can be solved with the following workaround:
 ```
 pip uninstall python-socketio python-engineio
 pip install "python-socketio<5"
