@@ -29,7 +29,24 @@ startup with sudo sv {start|stop} servicename
 log files are under /var/log/servicename/current
 
 configuration under .pypilot, which links to /mnt/mmcblk0p2/.pypilot
+```
+## Upgrade pypilot on tinypilot
 
+```
+tce-load -i python3.6.tcz
+echo '3.6' > /opt/python
+mkdir pypilot-update
+cd pypilot-update/
+git clone git://github.com/pypilot/pypilot
+git clone --depth 1 git://github.com/pypilot/pypilot_data
+cp -rv pypilot_data/* pypilot
+cd pypilot
+. pypilot.build
+
+```
+
+## Run pypilot at the prompt
+```
 tc@box:/mnt/mmcblk0p2/.pypilot$ sudo sv stop pypilot
 ok: down: pypilot: 0s
 tc@box:/mnt/mmcblk0p2/.pypilot$ pypilot
