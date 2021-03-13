@@ -20,8 +20,8 @@ Instead, like many IoT devices nowadays, Tinypilot manifests upon startup a wi-f
 
 <p align="center"><img src="https://user-images.githubusercontent.com/17980560/111015975-a07b1800-83ab-11eb-9807-a6964a99fdd5.png"/></p>
 
-* Tinypilot won’t restart by itself, so you would have to unplug and replug the power. 
-* Find the IP address of your tinypilot by typing the following on your openplotter:
+* After submit, the screen will become unresponsive when the ip address was changed, because the ip address change will become almost immediately effective. So you'd need to change the address in the browser address bar if you want to continue with the browser interface.
+* If you did not specify a fixed ip address in the Client Mode Address box, find the ip address of your tinypilot by typing the following on your openplotter:
 ```
 pi@openplotter:~ $ sudo grep DHCPACK /var/log/daemon.log | tail
 Mar 10 22:26:46 openplotter dnsmasq-dhcp[579]: DHCPACK(wlan9) 10.10.10.159 a4:34:d9:e4:bc:d6 marco-desktop
@@ -29,7 +29,7 @@ Mar 10 22:46:32 openplotter dnsmasq-dhcp[579]: DHCPACK(wlan9) 10.10.10.82 b8:27:
 ```
 In the example above, you see that the last IP-address that was handed out, was 10.10.10.82, so you should be able to type http://10.10.10.82 in your browser to get back to the browser interface of tinypilot. 
 
-> If you specify a fixed IP address in the boc Client Mode Address, as shown in the picture, you don't have to find out what your IP address is, because you already know. The address you specify must be between 10.10.10.2 and 10.10.10.49, otherwise there might be clashes with addresses that openplotter has handed out to other clients.
+> If you did specify a fixed IP address in the boc Client Mode Address, as shown in the picture, you don't have to find out what your IP address is, because you already know. The address you specify must be between 10.10.10.2 and 10.10.10.49, otherwise there might be clashes with addresses that openplotter has handed out to other clients.
 
 You can now go to the OpenCPN plugin on your openplotter machine. When you change the ip address in Config --> Host to the IP address of your tinypilot, your OpenCPN plugin is now controlling your tinypilot.
 
