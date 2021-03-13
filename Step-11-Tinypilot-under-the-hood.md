@@ -31,6 +31,7 @@ log files are under /var/log/servicename/current
 configuration under .pypilot, which links to /mnt/mmcblk0p2/.pypilot
 ```
 ## Upgrade pypilot on tinypilot
+Basic process is to replace pypilot.tcz with a new version. To make a new pypilot.tcz file, you clone from github and run pypilot.build:
 
 ```
 tce-load -i python3.6.tcz
