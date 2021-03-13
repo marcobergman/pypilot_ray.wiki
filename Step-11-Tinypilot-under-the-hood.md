@@ -31,7 +31,9 @@ log files are under /var/log/servicename/current
 configuration under .pypilot, which links to /mnt/mmcblk0p2/.pypilot
 ```
 ## Upgrade pypilot on tinypilot
-Basic process is to replace pypilot.tcz with a new version. To make a new pypilot.tcz file, you clone from github and run pypilot.build:
+Basic process is to replace pypilot.tcz with a new version. To make a new pypilot.tcz file, clone pypilot from github and run pypilot.build.
+
+To clone, tinypilot needs to be connected to the internet. If it is connected as a client to the openplotter wi-fi access point, and openplotter is connected to the internet with a cable (or, on the boat, with a USB-tether to your smart phone), you can clone directly from the tinypilot.
 
 ```
 tce-load -i python3.6.tcz
