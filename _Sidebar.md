@@ -30,4 +30,5 @@ Pypilot Workbook
   * [Step 9: Wiring up the Nano](Step-9-Wiring-up-the-Nano)
   * [Step 10: Installing Tinypilot](Step-10-Installing-Tinypilot)
   * [Step 11: Tinypilot under the hood](Step-11-Tinypilot-under-the-hood)
+  * [Step 12: Using openplotter tools remotely](Step-12-Using-openplotter-tools-remotely)
 - [Todo](Todo)
