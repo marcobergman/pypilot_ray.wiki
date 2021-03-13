@@ -31,10 +31,9 @@ log files are under /var/log/servicename/current
 configuration under .pypilot, which links to /mnt/mmcblk0p2/.pypilot
 ```
 ## Upgrade pypilot on tinypilot
-Basic process is to replace pypilot.tcz with a new version. To make a new pypilot.tcz file, clone pypilot from github and run pypilot.build.
+Upgrading pypilot on tinypilot is essentially replacing pypilot.tcz with a new version. To make a new pypilot.tcz file, clone pypilot from github and run pypilot.build.
 
-To clone, tinypilot needs to be connected to the internet. If it is connected as a client to the openplotter wi-fi access point, and openplotter is connected to the internet with a cable (or, on the boat, with a USB-tether to your smart phone), you can clone directly from the tinypilot. NOTE: this only works if you specified DHCP (=no Client Mode Address) in the tinypilot wi-fi settings. If you specified a fixed ip address, you will get the message `fatal: Unable to look up github.com (port 9418) (Temporary failure in name resolution)
-`
+To clone, tinypilot needs to be connected to the internet. If it is connected as a client to the openplotter wi-fi access point, and openplotter is connected to the internet with a cable (or, on the boat, with a USB-tether to your smart phone), you can clone directly from the tinypilot. NOTE: this only works if you specified DHCP (=no Client Mode Address) in the tinypilot wi-fi settings. If you specified a fixed ip address, you will get the message `fatal: Unable to look up github.com (port 9418) (Temporary failure in name resolution)`.
 
 ```
 mkdir pypilot-update
