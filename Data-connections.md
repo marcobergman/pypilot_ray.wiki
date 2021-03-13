@@ -46,7 +46,7 @@ $APXDR,A,0.277,D,ROLL*6B
 $APHDM,21.297,M*0C
 ```
 
-In the snipplet above you see how you **receive **from pypilot the pitch, roll and magnetic heading. 
+In the snipplet above you see how you **receive** from pypilot the pitch, roll and magnetic heading. 
 
 You can also **send** NMEA0183 messages to this socket 20220. The following messages are recognized:
 * APB (bearing to waypoint and crosstrack error)
