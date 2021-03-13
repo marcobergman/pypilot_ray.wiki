@@ -31,6 +31,8 @@ In the example above, you see that the last IP-address that was handed out, was 
 
 > If you specify a fixed IP address in the boc Client Mode Address, as shown in the picture, you don't have to find out what your IP address is, because you already know. The address you specify must be between 10.10.10.2 and 10.10.10.49, otherwise there might be clashes with addresses that openplotter has handed out to other clients.
 
+You can now go to the OpenCPN plugin on your openplotter machine. When you change the ip address in Config --> Host to the IP address of your tinypilot, your OpenCPN plugin is now controlling your tinypilot.
+
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110994961-e0290c00-8379-11eb-967b-e21ff14f32dd.png"/></p>
 
 
