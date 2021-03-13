@@ -31,28 +31,7 @@ In the example above, you see that the last IP-address that was handed out, was 
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/110994961-e0290c00-8379-11eb-967b-e21ff14f32dd.png"/></p>
 
-* At the time of writing, the latest tinypilot image is shipped with pypilot version v0.12, so you cannot access it with a recent OpenCPN plugin user interface. Pypilot on the tinypilot needs updating; for this, see the next Step.
 
-```
-pi@openplotter:~ $ ssh tc@10.10.10.82
-tc@10.10.10.82's password: pypilot
-tinypilot is a Sailboat Autopilot Distribution for raspberry pi
-
-   ( '>')
-  /) TC (\   Core is distributed with ABSOLUTELY NO WARRANTY.
- (/-_--_-\)           www.tinycorelinux.net
-
-tc@box:~$ netstat -antlp
-tcp        0      0 0.0.0.0:20220     0.0.0.0:*     LISTEN      1963/pypilot
-tcp        0      0 0.0.0.0:21311     0.0.0.0:*     LISTEN      1950/pypilot
-tcp        0      0 0.0.0.0:2947      0.0.0.0:*     LISTEN      1707/gpsd
-tcp        0      0 0.0.0.0:80        0.0.0.0:*     LISTEN      -
-tcp        0      0 0.0.0.0:33333     0.0.0.0:*     LISTEN      -
-tcp        0      0 0.0.0.0:22        0.0.0.0:*     LISTEN      -
-```
-
-•	Note that 21311 in the output above is a sign of old age: it should be 23322.
- 
 
 ***
 [Step 11 Tinypilot under the hood >>>](Step-11-Tinypilot-under-the-hood)
