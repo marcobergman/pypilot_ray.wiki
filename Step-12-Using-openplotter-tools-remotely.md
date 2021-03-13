@@ -1,4 +1,4 @@
-As said before, the tools on openplotter default to connect to the pypilot on localhost. They can, however, be used on a remote pypilot. This is useful when you want to connect to an attached tinypilot.
+As said before, the tools on openplotter default to connect to the pypilot on _localhost_. They can, however, be used on a _remote_ pypilot. This is useful when you want to connect to an attached tinypilot.
 
 This applies to the following scripts:
 * pypilot_client [-s ip-address]
