@@ -3,7 +3,7 @@ http://www.tinycorelinux.net/corebook.pdf
 - username tc password pypilot
 
 - In debian, packages are .deb files and they are once installed from the .deb file onto the file system. 
-- In tinycore linux, packages are .tcz files, and they are loaded at boot-time onto a read-only filesystem, and a symbolic link is created to the executables. The script that loads the packeges at boot-time, is the script /opt/bootlocal.sh
+- In tinycore linux, packages are .tcz files, and they are loaded at boot-time onto a read-only filesystem, and a symbolic link is created to the executables. The script that loads the packages at boot-time, is the script /opt/bootlocal.sh
 
 ```
 # This is the pypilot package:
