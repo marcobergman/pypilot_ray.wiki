@@ -27,7 +27,8 @@ External data connections are concerned with nautical data, like heading, wind a
 At the very minimum, pypilot can do with consuming or producing **no data** at all. It can simply hold the boat on a certain heading using the compass heading from its own IMU. 
 
 The magnetic heading, pitch and heel information that the IMU **produces** might be useful for other consumers on the boat, so it can be made available. 
-The nautical data consumed by pypilot have already been covered in the preceding text, and it has all to do with the autopilot modes ‘GPS/Track’, ‘Wind’ and ‘True Wind’. If you provide that data to pypilot, those autopilot modes become available, and you can select them in the User Interface.
+
+The nautical data **consumed** by pypilot have already been covered in the preceding text, and it has all to do with the autopilot modes ‘GPS/Track’, ‘Wind’ and ‘True Wind’. If you provide that data to pypilot, those autopilot modes become available, and you can select them in the User Interface.
 
 ## External data connections
 The external data can be transferred in 2 ways:
