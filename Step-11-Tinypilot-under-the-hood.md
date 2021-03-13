@@ -74,3 +74,7 @@ value 65535
 arduino servo found on [u'/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0', 38400]
 serialprobe success: /home/tc/.pypilot/servodevice [u'/dev/serial/by-id/usb-1a86_USB_Serial-if00-port0', 38400]
 ```
+
+
+***
+[Step 12: Using openplotter tools remotely](Step-12-Using-openplotter-tools-remotely)
